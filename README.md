@@ -6,7 +6,7 @@
 <p align="center">
   <a href="https://princedeb162.github.io/Portfolio/">Portfolio</a> ·
   <a href="mailto:debprince21@gmail.com">Email</a> ·
-  <a href="https://www.linkedin.com/in/princedeb/">LinkedIn</a> ·
+  <a href="https://www.linkedin.com/in/princedeb/">LinkedIn</a>
   
 </p>
 
