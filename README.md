@@ -4,10 +4,10 @@
 </p>
 
 <p align="center">
-  <a href="https://princedeb162.github.io/Portfolio/">Portfolio</a> ·
-  <a href="mailto:debprince21@gmail.com">Email</a> ·
-  <a href="https://www.linkedin.com/in/princedeb">LinkedIn</a> ·
-  <a href="https://twitter.com/PRINCE_DEB_">X / Twitter</a>
+  <a href="https://princedeb162.github.io/Portfolio/" target="_blank" rel="noopener noreferrer">Portfolio</a> ·
+  <a href="mailto:debprince21@gmail.com" target="_blank" rel="noopener noreferrer">Email</a> ·
+  <a href="https://www.linkedin.com/in/princedeb" target="_blank" rel="noopener noreferrer">LinkedIn</a> ·
+  <a href="https://twitter.com/PRINCE_DEB_" target="_blank" rel="noopener noreferrer">X / Twitter</a>
 </p>
 
 ---
@@ -25,6 +25,6 @@
 | **Design** | Adobe XD |
 
 ### Featured Work
-- **[Portfolio](https://princedeb162.github.io/Portfolio/)** — Selected projects and case studies.
-- **[Repo 1 Name](https://github.com/PrinceDeb162/repo-1)** — Short problem + stack summary.
-- **[Repo 2 Name](https://github.com/PrinceDeb162/repo-2)** — Short problem + stack summary.
+- <a href="https://princedeb162.github.io/Portfolio/" target="_blank" rel="noopener noreferrer"><strong>Portfolio</strong></a> — Selected projects and case studies.
+- <a href="https://github.com/PrinceDeb162/repo-1" target="_blank" rel="noopener noreferrer"><strong>Repo 1 Name</strong></a> — Short problem + stack summary.
+- <a href="https://github.com/PrinceDeb162/repo-2" target="_blank" rel="noopener noreferrer"><strong>Repo 2 Name</strong></a> — Short problem + stack summary.
