@@ -24,7 +24,4 @@
 | **Data & ML** | PyTorch, TensorFlow, OpenCV, MATLAB |
 | **Design** | Adobe XD |
 
-### Featured Work
-- <a href="https://princedeb162.github.io/Portfolio/" target="_blank" rel="noopener noreferrer"><strong>Portfolio</strong></a> — Selected projects and case studies.
-- <a href="https://github.com/PrinceDeb162/repo-1" target="_blank" rel="noopener noreferrer"><strong>Repo 1 Name</strong></a> — Short problem + stack summary.
-- <a href="https://github.com/PrinceDeb162/repo-2" target="_blank" rel="noopener noreferrer"><strong>Repo 2 Name</strong></a> — Short problem + stack summary.
+
